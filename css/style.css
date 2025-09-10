@@ -1,0 +1,62 @@
+body {
+    background-color: lightgoldenrodyellow;
+}
+
+h1 {
+    color: black;
+    font-family: 'Helvetica';
+    font-size: 60px;
+    letter-spacing: 3px;
+    font-weight: lighter;
+    padding: 20px;
+}
+
+ul.navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Updated navbar styles to use descendant selectors */
+.navbar li {
+  float: left;
+  font-family: 'Helvetica';
+  font-size: 20px;
+  color: black;
+}
+
+.navbar li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.navbar li a:hover {
+  background-color: #d49d4491;
+}
+
+h2 {
+    color: black;
+    font-family: 'Helvetica';
+    font-size: 40px;
+    letter-spacing: 2px;
+    font-weight: lighter;
+    padding: 10px;
+    text-decoration: underline;
+}
+
+ul {
+    font-family: 'Helvetica';
+    font-weight: lighter
+}
+
+p {
+    font-family: 'Helvetica';
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin: 25px;
+}
